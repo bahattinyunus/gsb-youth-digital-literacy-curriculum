@@ -1,5 +1,8 @@
 # 🚀 GSB Dijital Okuryazarlık Eğitimi
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 <div align="center">
 
 ![GSB Banner](assets/banner.png)
